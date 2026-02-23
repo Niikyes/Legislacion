@@ -1,0 +1,99 @@
+{
+  "year": 2022,
+  "finalScore": 0.0,
+  "dimensions": [
+    {
+      "id": "GOV",
+      "name": "Gobierno Digital",
+      "score": 68.89,
+      "weight": 30,
+      "description": "Índice de Desarrollo de E-Gobierno (EGDI) 2022.",
+      "details": {
+        "type": "subcomponents",
+        "data": [
+          { "label": "OSI", "name": "Online Service Index", "value": 0.7651, "desc": "Mide el alcance y la calidad de los servicios en línea." },
+          { "label": "TII", "name": "Telecomm. Infrastructure", "value": 0.5269, "desc": "Infraestructura de telecomunicaciones y conectividad." },
+          { "label": "HCI", "name": "Human Capital Index", "value": 0.7748, "desc": "Capital humano, alfabetización y escolarización." }
+        ],
+        "sources": [
+          {
+            "title": "Informe E-Government Survey 2022",
+            "fileName": "pdfs/2022/gov2022.pdf",
+            "page": 1
+          },
+          {
+            "title": "Anexo / Documento Complementario",
+            "fileName": "pdfs/2022/gov1.pdf",
+            "page": 1
+          }
+        ]
+      }
+    },
+    { 
+      "id": "ACC", "name": "Acceso e Infra.", "score": 51.82, "weight": 20, "description": "Infraestructura y acceso a tecnologías (Datos 2022).",
+      "details": {
+        "type": "hybrid",
+        "data": {
+          "title": "Componentes de Acceso (ACC) 2022",
+          "subComponents": [
+            { "label": "IH", "value": 0.604, "desc": "Hogares con acceso a internet" },
+            { "label": "UI", "value": 0.697, "desc": "Personas que utilizan internet" },
+            { "label": "CA", "value": 0.588, "desc": "Personas que tienen celular activado" },
+            { "label": "SP", "value": 0.522, "desc": "Teléfono inteligente (Smartphone)" },
+            { "label": "AI", "value": 0.820, "desc": "Analfabetismo digital (Valor inverso)" }
+          ],
+          "calculationTitle": "FÓRMULA Y CÁLCULO",
+          "calculationContent": [
+             { "type": "image", "src": "images/2022/acc_formula1.png" },
+             { "type": "image", "src": "images/2022/acc_formula2.png" }
+          ]
+        },
+        "sources": [
+          { "title": "Fuente: Tecnologías de la información y comunicación", "fileName": "pdfs/2020/acc.pdf", "page": 4 }
+        ]
+      }
+    },
+        
+    { "id": "ECO", "name": "Economía Digital", "score": 0, "weight": 25, "description": "Datos pendientes" },
+    {
+        "id": "PAY", 
+        "name": "Pagos Digitales", 
+        "score": 52.30, 
+        "weight": 25, 
+        "description": "Inclusión financiera y pagos digitales (2022).",
+        "details": {
+            "type": "sources-image",
+            "data": {
+            "mainTitle": "Pagos Digitales (PAY) 2022",
+            "sourceIntro": "Datos obtenidos de las siguientes fuentes oficiales y bases de datos:",
+            "contentTitle": "Análisis y Desglose de Datos 2022",
+            "contentImages": [
+                { "src": "images/2022/pay1.png", "alt": "Desglose PAY 1" },
+                { "src": "images/2022/pay2.png", "alt": "Desglose PAY 2" },
+                { "src": "images/2022/pay3.png", "alt": "Desglose PAY 3" }
+            ],
+            "sourcesList": [
+                {
+                "type": "link",
+                "title": "Banco Central del Ecuador",
+                "desc": "Base de datos del Banco Central sobre inclusión financiera.",
+                "url": "https://contenido.bce.fin.ec/documentos/informacioneconomica/MediosPago/ix_SPI.html#"
+                },
+                {
+                "type": "excel",
+                "title": "PAY-CS-POS-2022",
+                "desc": "Transacciones en Puntos de Venta (Superintendencia).",
+                "fileName": "excel/2022/PAY-CS-POS-2022.xlsx"
+                },
+                {
+                "type": "excel",
+                "title": "PAY-CS-MONTO RETIRO 2022",
+                "desc": "Montos de retiro en cajeros y ventanillas.",
+                "fileName": "excel/2022/PAY-CS-MONTO_RETIRO_2022.xlsx"
+                }
+            ]
+            }
+        }  
+    }
+  ]
+}

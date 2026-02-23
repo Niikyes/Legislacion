@@ -1,0 +1,116 @@
+{
+  "year": 2025,
+  "finalScore": 0.0,
+  "dimensions": [
+    {
+      "id": "GOV",
+      "name": "Gobierno Digital",
+      "score": 86.60,
+      "weight": 30,
+      "description": "Estimación basada en proyección de datos.",
+      "details": {
+        "type": "interpolation",
+        "data": {
+          "title": "PROYECCIÓN entre 2022 y 2025",
+          "subtitle": "FORMULA DE ESTIMACIÓN",
+          "description": "El valor estimado para 2025 se proyecta utilizando los datos de los años 2022 y 2024.",
+          "content": [
+            { "type": "image", "src": "images/2025/formula1.png", "alt": "Fórmula general" },
+            { "type": "text", "lines": [
+              "Y = valor que se quiere estimar (EDGI 2025)",
+              "Y₀ = valor histórico (EDGI 2022)",
+              "Y₁ = valor reciente (EDGI 2024)",
+              "X₀ = año histórico (2022)",
+              "X₁ = año reciente (2024)",
+              "X = año proyectado (2025)"
+            ]},
+            { "type": "image", "src": "images/2025/formula2.png", "alt": "Reemplazo de valores" },
+            { "type": "text", "lines": [
+              "Por ende, se deduce a la siguiente formula"
+            ]},
+            { "type": "image", "src": "images/2025/formula3.png", "alt": "Resultado final" }
+          ]
+        },
+        "sources": [
+          {
+            "title": "Fuente Histórica: EGDI 2022",
+            "fileName": "pdfs/2021/gov1.pdf",
+            "page": 5
+          },
+          {
+            "title": "Fuente Reciente: EGDI 2024",
+            "fileName": "pdfs/2021/gov2.pdf",
+            "page": 10
+          }
+        ]
+      }
+    },
+    { 
+      "id": "ACC", "name": "Acceso e Infra.", "score": 74.10, "weight": 20, "description": "Infraestructura y acceso a tecnologías (Proyección 2025).",
+      "details": {
+        "type": "hybrid",
+        "data": {
+          "title": "Componentes de Acceso (ACC) 2025",
+          "subComponents": [
+            { "label": "IH", "value": 0.713, "desc": "Hogares con acceso a internet" },
+            { "label": "UI", "value": 0.801, "desc": "Personas que utilizan internet" },
+            { "label": "CA", "value": 0.619, "desc": "Personas que tienen celular activado" },
+            { "label": "SP", "value": 0.593, "desc": "Teléfono inteligente (Smartphone)" },
+            { "label": "AI", "value": 0.021, "desc": "Analfabetismo digital (Valor inverso)" }
+          ],
+          "calculationTitle": "FÓRMULA Y CÁLCULO",
+          "calculationContent": [
+             { "type": "image", "src": "images/2025/acc_formula1.png" },
+             { "type": "image", "src": "images/2025/acc_formula2.png" }
+          ]
+        },
+        "sources": [
+          { "title": "Fuente: Tecnologías de la información y comunicación", "fileName": "pdfs/2020/acc.pdf", "page": 4 }
+        ]
+      }
+    },
+    { "id": "ECO", "name": "Economía Digital", "score": 0, "weight": 25, "description": "Datos pendientes" },
+    {
+      "id": "PAY", "name": "Pagos Digitales", "score": 36.48, "weight": 25, "description": "Inclusión financiera y pagos digitales (2025).",
+      "details": {
+        "type": "sources-image",
+        "data": {
+          "mainTitle": "Pagos Digitales (PAY) 2025",
+          "sourceIntro": "Fuentes PDF, Excel y Enlaces Oficiales:",
+          "sourcesList": [
+            { "type": "link", "title": "BCE - Medios de Pago", "desc": "Enlace oficial", "url": "https://contenido.bce.fin.ec/documentos/informacioneconomica/MediosPago/ix_SPI.html#" },
+            { "type": "link", "title": "Superbancos", "desc": "Servicios Financieros", "url": "https://www.superbancos.gob.ec/estadisticas/portalestudios/servicios-financieros/" },
+            {
+                "type": "excel",
+                "title": "PAY-CS-POS-2025",
+                "desc": "Transacciones en Puntos de Venta (Superintendencia).",
+                "fileName": "excel/2025/PAY-CS-POS-2025.xlsx"
+                },
+                {
+                "type": "excel",
+                "title": "PAY-CS-MONTO RETIRO 2025",
+                "desc": "Montos de retiro en cajeros y ventanillas.",
+                "fileName": "excel/2025/PAY-CS-MONTO_RETIRO_2025.xlsx"
+                }
+          ],
+          "contentTitle": "Desglose PAY 2025",
+          "content": [
+            { "type": "subtitle", "text": "1) GD 2025 (Grado de Desarrollo Digital)" },
+            { "type": "image", "src": "images/2025/pay1.png", "alt": "Imagen 1" },
+            { "type": "subtitle", "text": "2) CS (Índice de Desarrollo del Sistema de Pagos)" },
+            { "type": "list", "items": [
+              "POS (monto facturado anual) 2025= 14,658,240,959",
+              "Monto de Retiro 2025: 65,338,087,074"
+            ]},
+            { "type": "image", "src": "images/2025/pay2.png", "alt": "Imagen 2" },
+            { "type": "subtitle", "text": "Calculo PAY" },
+            { "type": "image", "src": "images/2025/pay3.png", "alt": "Imagen 3" }
+          ]
+        },
+        "sources": [
+          { "title": "Sistema de Pagos Interbancarios /PIB (PDF)", "fileName": "pdfs/2020/SPI_PIB.pdf", "page": 1 }
+        ]
+      }
+    }
+  ]
+}

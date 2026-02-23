@@ -1,0 +1,121 @@
+{
+  "year": 2023,
+  "finalScore": 43.4,
+  "dimensions": [
+    {
+      "id": "GOV",
+      "name": "Gobierno Digital",
+      "score": 73.44,
+      "weight": 30,
+      "description": "Estimación basada en interpolación lineal del EGDI.",
+      "details": {
+        "type": "interpolation",
+        "data": {
+          "title": "INTERPOLACION LINEAL entre 2022 y 2024",
+          "subtitle": "FORMULA DE INTERPOLACION LINEAL",
+          "description": "El valor de 2023 se obtiene mediante una interpolación lineal entre los reportes oficiales de 2022 y 2024.",
+          "content": [
+            { "type": "image", "src": "images/2023/formula1.png", "alt": "Fórmula general" },
+            { "type": "text", "lines": [
+              "Y = valor que se quiere estimar (EDGI 2023)",
+              "Y₀ = valor inicial (EDGI 2022)",
+              "Y₁ = valor final (EDGI 2024)",
+              "X₀ = año inicial (2022)",
+              "X₁ = año final (2024)",
+              "X = año que se quiere estimar (2023)"
+            ]},
+            { "type": "image", "src": "images/2023/formula2.png", "alt": "Reemplazo de valores" },
+            { "type": "text", "lines": [
+              "Por ende, se deduce a la siguiente formula"
+            ]},
+            { "type": "image", "src": "images/2023/formula3.png", "alt": "Resultado final" }
+          ]
+        },
+        "sources": [
+          {
+            "title": "Fuente Base: EGDI 2022",
+            "fileName": "pdfs/2021/gov1.pdf",
+            "page": 5
+          },
+          {
+            "title": "Fuente Destino: EGDI 2024",
+            "fileName": "pdfs/2021/gov2.pdf",
+            "page": 10
+          }
+        ]
+      }
+    },
+    { 
+      "id": "ACC", "name": "Acceso e Infra.", "score": 54.82, "weight": 20, "description": "Infraestructura y acceso a tecnologías (Datos 2023).",
+      "details": {
+        "type": "hybrid",
+        "data": {
+          "title": "Componentes de Acceso (ACC) 2023",
+          "subComponents": [
+            { "label": "IH", "value": 0.622, "desc": "Hogares con acceso a internet" },
+            { "label": "UI", "value": 0.727, "desc": "Personas que utilizan internet" },
+            { "label": "CA", "value": 0.596, "desc": "Personas que tienen celular activado" },
+            { "label": "SP", "value": 0.556, "desc": "Teléfono inteligente (Smartphone)" },
+            { "label": "AI", "value": 0.760, "desc": "Analfabetismo digital (Valor inverso)" }
+          ],
+          "calculationTitle": "FÓRMULA Y CÁLCULO",
+          "calculationContent": [
+             { "type": "image", "src": "images/2023/acc_formula1.png" },
+             { "type": "image", "src": "images/2023/acc_formula2.png" }
+          ]
+        },
+        "sources": [
+          { "title": "Fuente: Tecnologías de la información y comunicación", "fileName": "pdfs/2020/acc.pdf", "page": 4 }
+        ]
+      }
+    },
+    { 
+      "id": "ECO", "name": "Economía Digital", "score": 2.2, "weight": 25, "description": "Impacto en el PIB (Exportaciones, VAB, IED)" 
+    },
+    {
+      "id": "PAY", "name": "Pagos Digitales", "score": 39.2, "weight": 25, "description": "Inclusión financiera y pagos digitales (2023).",
+      "details": {
+        "type": "sources-image",
+        "data": {
+          "mainTitle": "Pagos Digitales (PAY) 2023",
+          "sourceIntro": "Fuentes PDF, Excel y Enlaces Oficiales:",
+          "sourcesList": [
+            { "type": "link", "title": "BCE - Medios de Pago", "desc": "Enlace oficial", "url": "https://contenido.bce.fin.ec/documentos/informacioneconomica/MediosPago/ix_SPI.html#" },
+            { "type": "link", "title": "Superbancos", "desc": "Servicios Financieros", "url": "https://www.superbancos.gob.ec/estadisticas/portalestudios/servicios-financieros/" },
+            { "type": "link", "title": "Información Economica", "desc": "PIB Nominal Anual", "url": "https://contenido.bce.fin.ec/documentos/informacioneconomica/indicadores/real/PIBNominalAnual.html" },
+            {
+                "type": "excel",
+                "title": "PAY-CS-POS-2023",
+                "desc": "Transacciones en Puntos de Venta (Superintendencia).",
+                "fileName": "excel/2023/PAY-CS-POS-2023.xlsx"
+                },
+                {
+                "type": "excel",
+                "title": "PAY-CS-MONTO RETIRO 2023",
+                "desc": "Montos de retiro en cajeros y ventanillas.",
+                "fileName": "excel/2023/PAY-CS-MONTO_RETIRO_2023.xlsx"
+                }
+          ],
+          "contentTitle": "Desglose PAY 2023",
+          "content": [
+            { "type": "image", "src": "images/2023/pay1.png", "alt": "Imagen 1" },
+            { "type": "subtitle", "text": "GD Y Normalización" },
+            { "type": "image", "src": "images/2023/pay2.png", "alt": "Imagen 2" },
+            { "type": "subtitle", "text": "CS (Índice de Desarrollo del Sistema de Pagos)" },
+            { "type": "list", "items": [
+              "POS (monto facturado anual) 2023= 12,154,309,528",
+              "Monto de Retiro 2023: 41,913,411,487"
+            ]},
+            { "type": "image", "src": "images/2023/pay3.png", "alt": "Imagen 3" },
+            { "type": "subtitle", "text": "Calculo PAY" },
+            { "type": "image", "src": "images/2023/pay4.png", "alt": "Imagen 4" }
+          ]
+        },
+        "sources": [
+          { "title": "Sistema de Pagos Interbancarios /PIB (PDF)", "fileName": "pdfs/2020/SPI_PIB.pdf", "page": 1 },
+          { "title": "DOCUMENTO ESTADÍSTICO ANUAL DE MEDIOS DE PAGO ELECTRÓNICOS EN ECUADOR 2023(PDF)", "fileName": "pdfs/2023/PAY.pdf", "page": 14 }
+        ]
+      }
+    }
+  ]
+}

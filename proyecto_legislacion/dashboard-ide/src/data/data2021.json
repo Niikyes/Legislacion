@@ -1,0 +1,107 @@
+{
+  "year": 2021,
+  "finalScore": 0.0,
+  "dimensions": [
+    {
+      "id": "GOV",
+      "name": "Gobierno Digital",
+      "score": 71.15,
+      "weight": 30,
+      "description": "Estimación basada en interpolación lineal del EGDI.",
+      "details": {
+        "type": "interpolation",
+        "data": {
+          "title": "METODOLOGÍA DE INTERPOLACIÓN",
+          "description": "El valor de 2021 se obtiene mediante una interpolación lineal entre los reportes oficiales de 2020 y 2022.",
+          "content": [
+            { "type": "text", "lines": ["Paso 1: Identificar Límites", "Se toman los valores EGDI extremos."] },
+            { "type": "image", "src": "images/2021/formula1.png", "alt": "Paso 1: Identificar Límites" },
+            { "type": "text", "lines": ["Paso 2: Calcular la Pendiente", "Tasa de crecimiento anual."] },
+            { "type": "image", "src": "images/2021/formula2.png", "alt": "Paso 2: Calcular la Pendiente" },
+            { "type": "text", "lines": ["Paso 3: Aplicar Fórmula", "Se aplica la ecuación para 2021."] },
+            { "type": "image", "src": "images/2021/formula3.png", "alt": "Paso 3: Aplicar Fórmula" }
+          ]
+        },
+        "sources": [
+          { "title": "Fuente Base: EGDI 2020", "fileName": "pdfs/2021/gov1.pdf", "page": 10 },
+          { "title": "Fuente Destino: EGDI 2022", "fileName": "pdfs/2021/gov2.pdf", "page": 5 }
+        ]
+      }
+    },
+    { 
+      "id": "ACC", 
+      "name": "Acceso e Infra.", 
+      "score": 58.72, 
+      "weight": 20, 
+      "description": "Infraestructura y acceso a tecnologías (Datos 2021).",
+      "details": {
+        "type": "hybrid",
+        "data": {
+          "title": "Componentes de Acceso (ACC) 2021",
+          "subComponents": [
+            { "label": "IH", "value": 0.568, "desc": "Hogares con acceso a internet" },
+            { "label": "UI", "value": 0.702, "desc": "Personas que utilizan internet" },
+            { "label": "CA", "value": 0.6085, "desc": "Personas que tienen celular activado" },
+            { "label": "SP", "value": 0.5185, "desc": "Teléfono inteligente (Smartphone)" },
+            { "label": "AI", "value": 0.461, "desc": "Analfabetismo digital (Valor inverso)" }
+          ],
+          "calculationTitle": "DESGLOSE Y FÓRMULAS",
+          "calculationContent": [
+             { "type": "text", "text": "Por indicadores" },
+             { "type": "image", "src": "images/2021/acc_indicadores.png", "alt": "Gráfico de indicadores" },
+             { "type": "text", "text": "Fórmulas de Cálculo" },
+             { "type": "image", "src": "images/2020/acc_formula1.png" },
+             { "type": "image", "src": "images/2021/acc_formula2.png" }
+          ]
+        },
+        "sources": [
+          { "title": "Fuente: Tecnologías de la información y comunicación", "fileName": "pdfs/2020/acc.pdf", "page": 4 }
+        ]
+      }
+    },
+    { "id": "ECO", "name": "Economía Digital", "score": 0, "weight": 25, "description": "Datos pendientes" },
+    {
+      "id": "PAY", "name": "Pagos Digitales", "score": 25.96, "weight": 25, "description": "Inclusión financiera y pagos digitales (2021).",
+      "details": {
+        "type": "sources-image",
+        "data": {
+          "mainTitle": "Pagos Digitales (PAY) 2021",
+          "sourceIntro": "Fuentes PDF, Excel y Enlaces Oficiales:",
+          "sourcesList": [
+            { "type": "link", "title": "BCE - Medios de Pago", "desc": "Enlace oficial", "url": "https://contenido.bce.fin.ec/documentos/informacioneconomica/MediosPago/ix_SPI.html#" },
+            { "type": "link", "title": "Superbancos", "desc": "Servicios Financieros", "url": "https://www.superbancos.gob.ec/estadisticas/portalestudios/servicios-financieros/" },
+            {
+                "type": "excel",
+                "title": "PAY-CS-POS-2021",
+                "desc": "Transacciones en Puntos de Venta (Superintendencia).",
+                "fileName": "excel/2021/PAY-CS-POS-2021.xlsx"
+            },
+            {
+                "type": "excel",
+                "title": "PAY-CS-MONTO RETIRO 2021",
+                "desc": "Montos de retiro en cajeros y ventanillas.",
+                "fileName": "excel/2021/PAY-CS-MONTO_RETIRO_2021.xlsx"
+            }
+          ],
+          "contentTitle": "Desglose PAY 2021",
+          "content": [
+            { "type": "image", "src": "images/2021/pay1.png", "alt": "Imagen 1" },
+            { "type": "subtitle", "text": "GD Y Normalización" },
+            { "type": "image", "src": "images/2021/pay2.png", "alt": "Imagen 2" },
+            { "type": "subtitle", "text": "CS (Índice de Desarrollo del Sistema de Pagos)" },
+            { "type": "list", "items": [
+              "POS (monto facturado anual) 2021 = 9,520,203,267",
+              "Monto de Retiro 2021: 80,676,851,813"
+            ]},
+            { "type": "image", "src": "images/2021/pay3.png", "alt": "Imagen 3" },
+            { "type": "subtitle", "text": "Calculo PAY" },
+            { "type": "image", "src": "images/2021/pay4.png", "alt": "Imagen 4" }
+          ]
+        },
+        "sources": [
+          { "title": "Sistema de Pagos Interbancarios / PIB (PDF)", "fileName": "pdfs/2020/SPI_PIB.pdf", "page": 1 }
+        ]
+      }
+    }
+  ]
+}
